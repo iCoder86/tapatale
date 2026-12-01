@@ -613,5 +613,16 @@
     });
   }
 
+  /* ---------- Block pinch / double-tap zoom on iOS Safari (it ignores user-scalable=no) ---------- */
+  ['gesturestart', 'gesturechange', 'gestureend'].forEach(t =>
+    document.addEventListener(t, e => e.preventDefault(), { passive: false }));
+  document.addEventListener('touchmove', e => { if (e.touches.length > 1) e.preventDefault(); }, { passive: false });
+  let lastTouch = 0;
+  document.addEventListener('touchend', e => {
+    const t = Date.now();
+    if (t - lastTouch < 300 && !e.target.closest('input, textarea, select, a, button')) e.preventDefault();
+    lastTouch = t;
+  }, { passive: false });
+
   $$('.reveal').forEach(n => revObs.observe(n));
 })();

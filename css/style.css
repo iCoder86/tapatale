@@ -740,3 +740,11 @@ img { height: auto; }
   .spot-emoji { font-size: 2.2rem; }
   .xmas-special span { font-size: .66rem; padding: 3px 8px; }
 }
+
+/* --- mobile: no sideways overflow, no pinch / double-tap zoom --- */
+html, body { overflow-x: hidden; overflow-x: clip; max-width: 100%; }
+html { touch-action: pan-x pan-y; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+main > section, .footer, .cta-band { overflow-x: clip; }
+button, a, .story { touch-action: manipulation; }
+.game, .g-drag, .ff { touch-action: none; }
+input, select, textarea { font-size: 16px; } /* stops iOS auto-zoom on focus */
