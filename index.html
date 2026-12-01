@@ -2,338 +2,644 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Legal & Privacy - TapATale</title>
-  <style>
-    :root {
-      --primary: #4A90E2;
-      --primary-dark: #2C6CB0;
-      --accent: #FF9F1C;
-      --bg: #F7FAFC;
-      --surface: #FFFFFF;
-      --text: #2D3748;
-      --text-muted: #718096;
-      --border: #E2E8F0;
-    }
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>TapATale — Magical Interactive Storybooks for Kids</title>
+  <meta name="description" content="TapATale brings magical stories to life! Kids read, listen and play along with interactive animal tales on iPhone and iPad. No ads, no data collection — safe for little explorers.">
+  <meta name="theme-color" content="#1b1247">
+  <meta name="apple-itunes-app" content="app-id=6830042388">
+  <link rel="canonical" href="https://apps.apple.com/app/id6830042388">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+  <!-- Social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="TapATale — Magical Interactive Storybooks for Kids">
+  <meta property="og:description" content="Read, listen & play! Interactive animal tales for curious little minds on iPhone and iPad.">
+  <meta property="og:image" content="assets/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
 
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.68;
-      color: var(--text);
-      background-color: var(--bg);
-      padding: 0;
-      margin: 0;
-    }
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 
-    header {
-      background: linear-gradient(135deg, #1A1F36 0%, #2E3856 100%);
-      color: #FFFFFF;
-      padding: 48px 20px 32px;
-      text-align: center;
-    }
-
-    header h1 {
-      font-size: 2.2rem;
-      letter-spacing: -0.5px;
-      margin-bottom: 8px;
-    }
-
-    header p {
-      color: #CBD5E0;
-      font-size: 1.05rem;
-    }
-
-    .container {
-      max-width: 860px;
-      margin: -20px auto 40px;
-      padding: 0 16px;
-    }
-
-    /* Tab Switcher */
-    .tab-switcher {
-      display: flex;
-      background: #FFFFFF;
-      border-radius: 12px;
-      padding: 6px;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
-      margin-bottom: 24px;
-      gap: 6px;
-    }
-
-    .tab-btn {
-      flex: 1;
-      border: none;
-      background: none;
-      padding: 12px 18px;
-      font-size: 1rem;
-      font-weight: 600;
-      color: var(--text-muted);
-      border-radius: 8px;
-      cursor: pointer;
-      transition: all 0.2s ease-in-out;
-    }
-
-    .tab-btn:hover {
-      color: var(--primary);
-    }
-
-    .tab-btn.active {
-      background: var(--primary);
-      color: #FFFFFF;
-      box-shadow: 0 2px 8px rgba(74, 144, 226, 0.3);
-    }
-
-    /* Main Card */
-    .card {
-      background: var(--surface);
-      border-radius: 16px;
-      padding: 40px;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
-      border: 1px solid var(--border);
-    }
-
-    @media (max-width: 600px) {
-      .card {
-        padding: 24px 18px;
-      }
-      header h1 {
-        font-size: 1.7rem;
-      }
-    }
-
-    .doc-section {
-      display: none;
-    }
-
-    .doc-section.active {
-      display: block;
-    }
-
-    h2 {
-      font-size: 1.6rem;
-      color: #1A202C;
-      margin-bottom: 6px;
-    }
-
-    .last-updated {
-      font-size: 0.9rem;
-      color: var(--text-muted);
-      margin-bottom: 24px;
-      display: block;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 12px;
-    }
-
-    h3 {
-      font-size: 1.25rem;
-      color: #2D3748;
-      margin-top: 28px;
-      margin-bottom: 12px;
-    }
-
-    p {
-      margin-bottom: 14px;
-    }
-
-    ul {
-      margin-left: 20px;
-      margin-bottom: 16px;
-    }
-
-    li {
-      margin-bottom: 8px;
-    }
-
-    .highlight-box {
-      background-color: #EBF8FF;
-      border-left: 4px solid var(--primary);
-      padding: 14px 18px;
-      border-radius: 6px;
-      margin: 18px 0;
-      font-size: 0.95rem;
-    }
-
-    footer {
-      text-align: center;
-      padding: 24px 16px 40px;
-      color: var(--text-muted);
-      font-size: 0.88rem;
-    }
-
-    a {
-      color: var(--primary);
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "TapATale",
+    "operatingSystem": "iOS, iPadOS",
+    "applicationCategory": "EducationalApplication",
+    "description": "Magical interactive storybooks for kids — read, listen and play along.",
+    "installUrl": "https://apps.apple.com/app/id6830042388",
+    "author": { "@type": "Person", "name": "Mehul Prabtani" }
+  }
+  </script>
 </head>
 <body>
 
-  <header>
-    <h1>TapATale</h1>
-    <p>Safe, Family-Friendly Interactive Storybooks</p>
-  </header>
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#home" class="brand" aria-label="TapATale home">
+      <img src="assets/img/icon.webp" alt="" width="44" height="44">
+      <span><span class="tap">TapA</span><span class="tale">Tale</span></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#stories">Stories</a></li>
+      <li><a href="#play">Play</a></li>
+      <li><a href="#screens">Screens</a></li>
+      <li><a href="#videos">Videos</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#legal">Privacy</a></li>
+    </ul>
+    <a class="btn btn-sun nav-cta" href="https://apps.apple.com/app/id6830042388" target="_blank" rel="noopener">⬇ Get the App</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+  </div>
+</header>
 
-  <div class="container">
-    <div class="tab-switcher" role="tablist">
-      <button class="tab-btn active" id="privacy-tab" onclick="switchTab('privacy')">Privacy Policy</button>
-      <button class="tab-btn" id="terms-tab" onclick="switchTab('terms')">Terms & Conditions</button>
+<main>
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="sky" id="sky" aria-hidden="true">
+    <div class="shooting"></div>
+  </div>
+  <div class="moon" aria-hidden="true"><b></b><b></b><i></i></div>
+
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="pill"><em>NEW</em> 30 magical adventures • 183 scenes</span>
+      <h1 aria-label="TapATale">
+        <span class="l y" style="--i:0">T</span><span class="l y" style="--i:1">a</span><span class="l y" style="--i:2">p</span><span class="l y" style="--i:3">A</span><span class="l g" style="--i:4">T</span><span class="l g" style="--i:5">a</span><span class="l g" style="--i:6">l</span><span class="l g" style="--i:7">e</span>
+      </h1>
+      <p class="tagline">Magical tales where kids <span class="rotator" id="rotator"><span>read</span></span> along! ✨</p>
+      <p class="hero-lead">Tap, drag and discover! Classic animal fables come alive with gorgeous art, gentle narration and playful mini-games inside every story.</p>
+
+      <div class="hero-cta">
+        <a class="appstore" href="https://apps.apple.com/app/id6830042388" target="_blank" rel="noopener" aria-label="Download TapATale on the App Store">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+          <span><small>Download on the</small><strong>App Store</strong></span>
+        </a>
+        <a class="btn btn-ghost" href="#play">🎮 Try a mini game</a>
+      </div>
+
+      <a class="app-chip" href="https://apps.apple.com/app/id6830042388" target="_blank" rel="noopener">
+        <img src="assets/img/icon.webp" alt="TapATale app icon" width="54" height="54">
+        <span>
+          <b>TapATale: Kids' Storybooks</b>
+          <small>📱 iPhone &amp; iPad • 🚫 No ads • 🔒 Kid-safe</small>
+        </span>
+      </a>
     </div>
 
-    <div class="card">
-      <!-- PRIVACY POLICY SECTION -->
-      <section id="privacy" class="doc-section active">
-        <h2>Privacy Policy</h2>
-        <span class="last-updated">Last Updated: November 2026</span>
-
-        <p>Welcome to <strong>TapATale</strong> ("we," "our," or "us"). We create safe, engaging, and imaginative interactive storybook experiences for children and families. Protecting the privacy of our young users and their families is our highest priority.</p>
-        
-        <p>This Privacy Policy explains our practices regarding information collection, usage, and disclosure when you use our mobile application (the "App").</p>
-
-        <div class="highlight-box">
-          <strong>Kids Category & Family Commitment:</strong> TapATale is built strictly for family audiences. We do not harvest personal data, do not profile children, and run zero third-party behavioral advertisements.
-        </div>
-
-        <h3>1. Compliance with Children’s Privacy Laws (COPPA & GDPR-K)</h3>
-        <p>TapATale is built for early childhood audiences. We strictly comply with:</p>
-        <ul>
-          <li>The <strong>Children’s Online Privacy Protection Act (COPPA)</strong> in the United States.</li>
-          <li>The <strong>General Data Protection Regulation (GDPR / GDPR-K)</strong> in the European Union.</li>
-          <li><strong>Apple’s App Store Review Guidelines for the Kids Category</strong>.</li>
-        </ul>
-        <p>We do not knowingly collect, store, or solicit personally identifiable information (PII) from children under the age of 13 (or under 16 in certain jurisdictions).</p>
-
-        <h3>2. Information We Do NOT Collect</h3>
-        <p>To ensure complete safety and privacy for children, TapATale:</p>
-        <ul>
-          <li>Does <strong>not</strong> collect names, home addresses, emails, phone numbers, or dates of birth from children.</li>
-          <li>Does <strong>not</strong> access or track precise GPS location data.</li>
-          <li>Does <strong>not</strong> use device microphones, cameras, or photo libraries for data collection.</li>
-          <li>Does <strong>not</strong> create behavioral profiles or track children across third-party apps or websites.</li>
-          <li>Does <strong>not</strong> integrate social media networks or public chat/messaging features.</li>
-        </ul>
-
-        <h3>3. Information We May Process</h3>
-        <p>The App operates with minimal data processing, purely to support internal operations:</p>
-        <ul>
-          <li><strong>Technical Diagnostics:</strong> Aggregated, anonymous crash reports and device performance metrics (such as OS version and device model) solely to resolve bugs and optimize stability.</li>
-          <li><strong>Local Device Storage:</strong> Reading progress, unlocked stories, and sound settings are saved locally on your device or linked to your private Apple iCloud account (if enabled). This data remains under your direct control.</li>
-          <li><strong>In-App Purchase Receipts:</strong> Transactions are handled securely through Apple’s StoreKit framework. We never access, store, or process your credit card numbers or payment details.</li>
-        </ul>
-
-        <h3>4. Zero Third-Party Advertising</h3>
-        <p>TapATale contains <strong>no</strong> third-party behavioral, contextual, or targeted advertising. We do not embed ad-tracking SDKs that monitor or harvest data from children.</p>
-
-        <h3>5. Parental Gates & External Links</h3>
-        <p>Any interaction outside the reading experience—such as purchasing additional stories, managing settings, contacting support, or visiting external links—is protected behind a secure <strong>Parental Gate</strong> designed to prevent accidental interactions or purchases by children.</p>
-
-        <h3>6. Data Retention and Deletion</h3>
-        <p>Because we do not store personal accounts or child information on remote servers, there is no remote personal profile data to store. You can erase all locally stored story progress and cached data at any time simply by deleting the App from your device.</p>
-
-        <h3>7. Changes to This Privacy Policy</h3>
-        <p>We may update this Privacy Policy periodically to reflect enhancements in our App or changes in legal requirements. Any modifications will be posted here with an updated "Last Updated" date.</p>
-
-        <h3>8. Contact Us</h3>
-        <p>If you have questions, feedback, or concerns regarding this Privacy Policy or your child’s privacy, please reach out to:</p>
-        <ul>
-          <li><strong>Developer:</strong> Mehul Prabtani</li>
-          <li><strong>Email:</strong> <a href="mailto:mprabtani@gmail.com">mprabtani@gmail.com</a></li>
-        </ul>
-      </section>
-
-      <!-- TERMS & CONDITIONS SECTION -->
-      <section id="terms" class="doc-section">
-        <h2>Terms and Conditions</h2>
-        <span class="last-updated">Last Updated: November 2026</span>
-
-        <p>Please read these Terms and Conditions ("Terms") carefully before using the <strong>TapATale</strong> mobile application ("App") operated by [Company/Developer Name] ("we," "our," or "us").</p>
-        
-        <p>By downloading, accessing, or using TapATale, you agree to be bound by these Terms. If you do not agree, do not download or use the App.</p>
-
-        <h3>1. Family Use & Parental Responsibility</h3>
-        <ul>
-          <li>TapATale is designed for use by children under the supervision and guidance of a parent or legal guardian.</li>
-          <li>If you are a parent or guardian allowing a minor to use the App, you agree to supervise their usage and accept full responsibility for all activities, including any transactions authorized under your Apple ID.</li>
-        </ul>
-
-        <h3>2. Intellectual Property Rights</h3>
-        <p>All content included within the App—including but not limited to illustrations, character designs, animations, stories, voiceover narrations, sound effects, music, trademarks, and code—is the exclusive property of [Company/Developer Name] or its licensors.</p>
-        <p>You are granted a limited, personal, non-exclusive, non-transferable, revocable license to access and use the App solely for non-commercial, personal entertainment and educational purposes. You may not copy, reverse-engineer, modify, redistribute, or extract source assets without our prior written consent.</p>
-
-        <h3>3. In-App Purchases and Subscriptions</h3>
-        <ul>
-          <li><strong>Transactions:</strong> Certain additional stories or features may be unlocked via In-App Purchases (IAP). All transactions are processed through Apple's App Store and are governed by Apple's Media Services Terms and Conditions.</li>
-          <li><strong>Parental Gate:</strong> All purchasing options are protected by an adult verification mechanism ("Parental Gate") to prevent unintentional purchases by young users.</li>
-          <li><strong>Refunds:</strong> Pricing is clearly displayed prior to purchase confirmation. Inquiries regarding refunds or billing disputes must be submitted directly to Apple Customer Support in accordance with Apple’s refund policies.</li>
-        </ul>
-
-        <h3>4. User Conduct</h3>
-        <p>When using TapATale, you agree not to:</p>
-        <ul>
-          <li>Attempt to bypass, disable, or tamper with security features or Parental Gates.</li>
-          <li>Interfere with the proper operation of the App or exploit software bugs.</li>
-          <li>Use the App for any commercial purpose or unauthorized public exhibition.</li>
-        </ul>
-
-        <h3>5. Disclaimer of Warranties</h3>
-        <p>TapATale is provided on an <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong> basis without warranties of any kind, whether express or implied. While we strive to maintain uninterrupted and error-free operation across supported iOS devices, we do not guarantee that the App will be free from temporary interruptions or device-specific compatibility anomalies.</p>
-
-        <h3>6. Limitation of Liability</h3>
-        <p>To the maximum extent permitted under applicable law, [Company/Developer Name] shall not be liable for any indirect, incidental, punitive, or consequential damages arising out of or related to your use of or inability to use the App.</p>
-
-        <h3>7. Governing Law</h3>
-        <p>These Terms shall be governed by and construed in accordance with the laws of [Your State / Country / Jurisdiction], without regard to conflict of law principles.</p>
-
-        <h3>8. Contact Information</h3>
-        <p>If you have questions regarding these Terms, please contact:</p>
-        <ul>
-          <li><strong>Developer:</strong> Mehul Prabtani</li>
-          <li><strong>Email:</strong> <a href="mailto:mprabtani@gmial.com">mprabtani@gmail.com</a></li>
-        </ul>
-      </section>
+    <div class="stage" aria-hidden="true">
+      <div class="stage-glow"></div>
+      <div class="ground"></div>
+      <div class="ipad hero-ipad">
+        <span class="btn-top"></span>
+        <div class="screen"><div class="slideshow">
+            <img src="assets/shots/ipad/162556.webp" alt="" class="on">
+            <img src="assets/shots/ipad/162546.webp" alt="" loading="lazy">
+            <img src="assets/shots/ipad/162622.webp" alt="" loading="lazy">
+            <img src="assets/shots/ipad/162605.webp" alt="" loading="lazy">
+            <img src="assets/shots/ipad/162628.webp" alt="" loading="lazy">
+        </div></div>
+      </div>
+      <div class="iphone hero-iphone">
+        <span class="btn-side b1"></span><span class="btn-side b2"></span><span class="btn-side b3"></span><span class="btn-side b4"></span>
+        <div class="screen"><div class="slideshow">
+            <img src="assets/shots/iphone/162342.webp" alt="" class="on">
+            <img src="assets/shots/iphone/162414.webp" alt="" loading="lazy">
+            <img src="assets/shots/iphone/162441.webp" alt="" loading="lazy">
+            <img src="assets/shots/iphone/162401.webp" alt="" loading="lazy">
+            <img src="assets/shots/iphone/162432.webp" alt="" loading="lazy">
+        </div></div>
+        <span class="island"></span>
+      </div>
+      <div class="speech">Drag a friend to the lion! 🦁</div>
+      <img class="hero-icon" src="assets/img/icon.webp" alt="" width="130" height="130" id="heroIcon">
+      <div class="xmas-special" id="xmasSpecial" hidden>
+        <img src="assets/img/icon-xmas.webp" alt="TapATale Christmas special app icon" width="96" height="96">
+        <span>🎄 Christmas Special</span>
+      </div>
+      <span class="floaty" style="left:-3%; top:46%; animation-delay:.6s">🦊</span>
+      <span class="floaty" style="right:30%; top:-6%; animation-delay:1.2s">⭐</span>
+      <span class="floaty" style="right:-4%; top:30%; animation-delay:.2s">🐰</span>
+      <span class="floaty" style="left:44%; bottom:-4%; animation-delay:1.8s">🦋</span>
     </div>
   </div>
 
-  <footer>
-    <p>&copy; 2026 [Company/Developer Name]. All rights reserved.</p>
-  </footer>
+  <div class="hills" aria-hidden="true">
+    <svg viewBox="0 0 1440 200" preserveAspectRatio="none">
+      <path d="M0 120 C 200 40 380 60 560 110 S 900 170 1100 100 1340 60 1440 90 V200 H0Z" fill="#2fa84f" opacity=".55"/>
+      <path class="grass-sway" d="M0 150 C 240 90 420 110 640 140 S 1040 190 1240 130 1400 120 1440 130 V200 H0Z" fill="#6fd36a" opacity=".85"/>
+      <path d="M0 175 C 260 140 520 150 760 170 S 1200 190 1440 160 V200 H0Z" fill="#fff8ec"/>
+    </svg>
+  </div>
+</section>
 
-  <script>
-    function switchTab(tabId) {
-      document.querySelectorAll('.doc-section').forEach(section => {
-        section.classList.remove('active');
-      });
-      document.querySelectorAll('.tab-btn').forEach(btn => {
-        btn.classList.remove('active');
-      });
+<!-- ================= HOW IT WORKS ================= -->
+<section class="section how" id="how">
+  <div class="blob" style="width:320px;height:320px;background:#ffd36b;left:-80px;top:40px"></div>
+  <div class="blob" style="width:300px;height:300px;background:#b9a8ff;right:-60px;bottom:0"></div>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">✨ How it works</span>
+      <h2>Every story is a <span class="squiggle">playground</span></h2>
+      <p>TapATale turns bedtime fables into hands-on adventures. Little explorers don't just watch the story — they help it happen!</p>
+    </div>
+    <div class="how-grid">
+      <article class="how-card c-read reveal">
+        <span class="num">1</span>
+        <span class="emoji">📖</span>
+        <h3>Read</h3>
+        <p>Big, friendly text and short scenes that are perfect for early readers and story-time with grown-ups.</p>
+      </article>
+      <article class="how-card c-listen reveal" style="--delay:.12s">
+        <span class="num">2</span>
+        <span class="emoji">🎧</span>
+        <h3>Listen</h3>
+        <p>Press play and let the narrator tell the tale, while soft music and forest sounds set the mood.</p>
+      </article>
+      <article class="how-card c-play reveal" style="--delay:.24s">
+        <span class="num">3</span>
+        <span class="emoji">👆</span>
+        <h3>Play</h3>
+        <p>Drag the crow to the necklace, help the lion peek into the well — every scene has a tap-and-drag surprise!</p>
+      </article>
+    </div>
+  </div>
+</section>
 
-      const activeSection = document.getElementById(tabId);
-      const activeTabBtn = document.getElementById(tabId + '-tab');
+<!-- ================= MINI GAME ================= -->
+<section class="section play" id="play">
+  <div class="blob" style="width:320px;height:320px;background:#b9a8ff;left:-100px;top:120px"></div>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">🎮 Try it right here</span>
+      <h2>Play a <span class="squiggle">mini story</span>!</h2>
+      <p>Three tiny scenes, just like in the app. Drag, feed and tap your way to the happy ending!</p>
+    </div>
+    <div class="game-wrap">
+      <aside class="game-side reveal">
+        <ol class="levels" id="levels">
+          <li data-level="0"><span class="lv-ic">🦊</span><div><b>Foxy's Magic Book</b><small>Drag Foxy to the glowing book</small></div><span class="lv-star">⭐</span></li>
+          <li data-level="1"><span class="lv-ic">🦁</span><div><b>The Hungry Lion</b><small>Feed him 3 tasty fruits</small></div><span class="lv-star">⭐</span></li>
+          <li data-level="2"><span class="lv-ic">✨</span><div><b>Firefly Night</b><small>Catch 6 glowing fireflies</small></div><span class="lv-star">⭐</span></li>
+        </ol>
+        <p class="game-tip">🔊 Tap <b>▶</b> in the game to hear the story read aloud — just like TapATale's narrator.</p>
+      </aside>
 
-      if (activeSection && activeTabBtn) {
-        activeSection.classList.add('active');
-        activeTabBtn.classList.add('active');
-        window.location.hash = tabId;
-      }
-    }
+      <div class="tablet-land reveal" style="--delay:.12s">
+        <div class="ipad land">
+          <span class="btn-top"></span>
+          <div class="screen">
+            <div class="game" id="game" aria-label="TapATale mini story game">
+              <div class="g-scene" id="gScene"></div>
+              <div class="g-bar">
+                <div class="g-left">
+                  <button class="g-pill" id="gExit" type="button">✕ Exit Story</button>
+                  <button class="g-round" id="gNarrate" type="button" aria-label="Read aloud">▶</button>
+                </div>
+                <div class="g-right">
+                  <button class="g-round" id="gSound" type="button" aria-label="Turn sound off">🔊</button>
+                  <span class="g-pill" id="gCount">1 of 3</span>
+                </div>
+              </div>
+              <div class="g-bubble" id="gBubble" aria-live="polite"></div>
+              <div class="g-dots" id="gDots"><i class="on"></i><i></i><i></i></div>
 
-    // Auto-switch to tab if URL has hash (e.g. #terms or #privacy)
-    window.addEventListener('DOMContentLoaded', () => {
-      const hash = window.location.hash.replace('#', '');
-      if (hash === 'terms' || hash === 'privacy') {
-        switchTab(hash);
-      }
-    });
-  </script>
+              <div class="g-start" id="gStart">
+                <div>
+                  <img src="assets/img/icon.webp" alt="" width="120" height="120">
+                  <h3>Foxy's Little Adventure</h3>
+                  <p>3 mini scenes • about 1 minute</p>
+                  <button class="btn btn-sun g-go" id="gGo" type="button">▶ Start the story</button>
+                </div>
+              </div>
+
+              <div class="g-win" id="gWin">
+                <div>
+                  <div class="g-stars"><span style="--i:0">⭐</span><span style="--i:1">⭐</span><span style="--i:2">⭐</span></div>
+                  <h3>Story complete!</h3>
+                  <p>You helped Foxy, fed the lion and lit up the night. 30 adventures are waiting in the app!</p>
+                  <div class="row">
+                    <a class="appstore sm" href="https://apps.apple.com/app/id6830042388" target="_blank" rel="noopener" aria-label="Download TapATale on the App Store">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+          <span><small>Download on the</small><strong>App Store</strong></span>
+        </a>
+                    <button class="btn btn-sun g-replay" id="gReplay" type="button">↺ Play again</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STORIES ================= -->
+<section class="section stories" id="stories">
+  <div class="blob" style="width:340px;height:340px;background:#7fe08a;right:-100px;top:60px"></div>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">📚 The story shelf</span>
+      <h2>Tales with a <span class="squiggle">lesson</span> inside</h2>
+      <p>Timeless animal fables about kindness, courage and clever thinking. Tap a card to reveal its lesson!</p>
+    </div>
+    <div class="shelf" id="shelf"></div>
+    <p class="flip-hint">👆 Tap any card to flip it • swipe for more on phones</p>
+  </div>
+</section>
+
+<!-- ================= SCREENS ================= -->
+<section class="section screens" id="screens">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">📱 Peek inside</span>
+      <h2>Made for little hands on <span class="squiggle">iPhone &amp; iPad</span></h2>
+      <p>Bright, cosy illustrations fill the whole screen. Swipe to explore real screens from the app.</p>
+    </div>
+    <div class="switch reveal" role="tablist" aria-label="Choose device">
+      <div class="switch-inner">
+        <span class="knob" id="knob"></span>
+        <button role="tab" class="on" aria-selected="true" data-dev="iphone">📱 iPhone</button>
+        <button role="tab" aria-selected="false" data-dev="ipad">📲 iPad</button>
+      </div>
+    </div>
+  </div>
+  <div class="carousel reveal">
+    <div class="track" id="track-iphone" data-track="iphone"></div>
+    <div class="track" id="track-ipad" data-track="ipad" hidden></div>
+  </div>
+  <div class="car-nav">
+    <button class="round-btn" id="prev" aria-label="Previous screenshot">←</button>
+    <button class="round-btn" id="next" aria-label="Next screenshot">→</button>
+  </div>
+</section>
+
+<!-- ================= VIDEOS ================= -->
+<section class="section videos" id="videos">
+  <div class="sky" id="sky2" aria-hidden="true"></div>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">🎬 Story spotlight</span>
+      <h2>Watch a story come alive</h2>
+      <p>A sneak peek at one of our 30 interactive adventures.</p>
+    </div>
+    <div class="spot">
+      <div class="spot-video reveal">
+        <div class="vframe" id="vframe">
+          <video id="spotVideo" data-src="assets/video/lions-tiny-hero.mp4" poster="assets/video/lions-tiny-hero-poster.jpg" muted loop playsinline preload="none" aria-label="The Lion's Tiny Hero story preview"></video>
+          <button class="v-play" id="vPlay" type="button" aria-label="Play video">▶</button>
+          <button class="sound" id="vSound" type="button" aria-label="Turn sound on">🔈</button>
+          <div class="v-progress"><i id="vBar"></i></div>
+        </div>
+        <span class="spot-emoji" style="left:-8%; top:12%">🦁</span>
+        <span class="spot-emoji" style="right:-8%; top:42%; animation-delay:1s">🐭</span>
+        <span class="spot-emoji" style="left:-4%; bottom:10%; animation-delay:2s">🍄</span>
+      </div>
+      <div class="spot-copy reveal" style="--delay:.12s">
+        <span class="kicker">⭐ Featured story</span>
+        <h3>The Lion's Tiny Hero</h3>
+        <p class="moral">“Even the smallest friend can be mighty.”</p>
+        <p>A proud lion gets tangled in jungle vines — and only a brave little mouse can help! Kids tap to free the lion, nibble the vines away and celebrate a brand-new friendship.</p>
+        <ul class="spot-facts">
+          <li>🎬 6 scenes</li><li>🕑 2 min</li><li>👆 Tap &amp; drag play</li><li>💛 Lesson: kindness</li>
+        </ul>
+        <a class="appstore" href="https://apps.apple.com/app/id6830042388" target="_blank" rel="noopener" aria-label="Download TapATale on the App Store">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+          <span><small>Download on the</small><strong>App Store</strong></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PARENTS ================= -->
+<section class="section parents" id="parents">
+  <div class="container">
+    <div class="safe-grid">
+      <div>
+        <div class="section-head reveal" style="text-align:left; margin:0 0 30px">
+          <span class="kicker" style="background:rgba(255,255,255,.12); color:#fff; box-shadow:none">💛 For grown-ups</span>
+          <h2>Safe, calm &amp; made with love</h2>
+          <p style="color:#cfc8f5">We built TapATale the way we'd want it for our own kids — no tricks, no tracking, just stories.</p>
+        </div>
+        <div class="safe-cards">
+          <div class="safe reveal"><div class="ic" style="background:#ff6fb533">🚫</div><h3>Zero ads</h3><p>No third-party advertising and no ad-tracking SDKs. Ever.</p></div>
+          <div class="safe reveal" style="--delay:.08s"><div class="ic" style="background:#22c3b533">🔒</div><h3>No personal data</h3><p>We don't collect names, emails, location or photos from children.</p></div>
+          <div class="safe reveal" style="--delay:.16s"><div class="ic" style="background:#ffc83d33">👨‍👩‍👧</div><h3>Parental gate</h3><p>Purchases, settings and links sit safely behind a grown-up check.</p></div>
+          <div class="safe reveal" style="--delay:.24s"><div class="ic" style="background:#7b5cff33">🌙</div><h3>Gentle by design</h3><p>Short scenes, soft music and kind lessons — perfect before bed.</p></div>
+        </div>
+      </div>
+      <div class="family reveal" style="--delay:.15s">
+        <img src="assets/img/family.webp" alt="A happy family reading TapATale stories together on an iPad" loading="lazy" width="900" height="900">
+        <span class="sticker">COPPA &amp; GDPR-K friendly ✔</span>
+      </div>
+    </div>
+
+    <div class="stats" id="stats">
+      <div class="stat reveal" style="--a:#ff9a3d; --b:#f0641e"><b data-count="30">0</b><span>Adventures</span></div>
+      <div class="stat reveal" style="--a:#a18bff; --b:#6a46f5; --delay:.08s"><b data-count="183">0</b><span>Story scenes</span></div>
+      <div class="stat reveal" style="--a:#7fe08a; --b:#26a556; --delay:.16s"><b data-count="0" data-suffix="">0</b><span>Ads or trackers</span></div>
+      <div class="stat reveal" style="--a:#ff8fc8; --b:#e2479a; --delay:.24s"><b data-count="100" data-suffix="%">0</b><span>Kid-safe fun</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="section about" id="about">
+  <div class="blob" style="width:360px;height:360px;background:#ffd36b;right:-120px;top:200px"></div>
+  <div class="container">
+    <div class="about-banner reveal">
+      <img src="assets/img/banner-wide.webp" alt="TapATale — Interactive Kids' Storybooks banner with Foxy on a glowing book" loading="lazy" width="2000" height="857">
+    </div>
+    <div class="about-grid">
+      <div class="reveal">
+        <span class="kicker">🦊 About us</span>
+        <h2>Hi! We're TapATale.</h2>
+        <p>TapATale started with a simple wish: to make screen time feel like story time. We take the timeless fables children have loved for generations — the clever rabbit, the brave little mouse, the steady tortoise — and gently bring them to life with hand-crafted illustrations, warm narration and playful, tap-and-drag moments.</p>
+        <p>Our guide, <strong>Foxy</strong>, and his glowing firefly friend lead kids through each tale. Along the way, children practise reading, listening and problem-solving, and every story ends with a kind, simple lesson to talk about together.</p>
+        <p>TapATale is an independent app, made with care and built to be safe for families from the very first tap.</p>
+        <div class="maker">
+          <span class="av">👨‍💻</span>
+          <div><b>Mehul Prabtani</b><small>Creator &amp; developer of TapATale</small></div>
+        </div>
+      </div>
+      <div class="values">
+        <div class="value reveal"><span class="ic" style="background:#ffe9c7">🎨</span><div><h3>Beautiful art</h3><p>Rich, colourful jungle and forest scenes that invite little eyes to explore.</p></div></div>
+        <div class="value reveal" style="--delay:.08s"><span class="ic" style="background:#e3dcff">🧠</span><div><h3>Learning through play</h3><p>Reading, listening and cause-and-effect play woven right into the story.</p></div></div>
+        <div class="value reveal" style="--delay:.16s"><span class="ic" style="background:#d8f6d4">💚</span><div><h3>Kindness first</h3><p>Every tale carries a gentle moral — honesty, teamwork, courage and wit.</p></div></div>
+        <div class="value reveal" style="--delay:.24s"><span class="ic" style="background:#ffd9ea">🛡️</span><div><h3>Privacy by default</h3><p>No accounts, no ads, no tracking. Progress stays on your device.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="cta-band">
+  <div class="container">
+    <div class="cta-box reveal">
+      <div class="sky" id="sky3" aria-hidden="true"></div>
+      <img class="icon-big" src="assets/img/icon.webp" alt="TapATale app icon" width="150" height="150" loading="lazy">
+      <div style="position:relative">
+        <h2>Ready for tonight's adventure?</h2>
+        <p>Download TapATale on the App Store and start your first story in seconds.</p>
+      </div>
+      <a class="appstore" style="position:relative" href="https://apps.apple.com/app/id6830042388" target="_blank" rel="noopener" aria-label="Download TapATale on the App Store">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.960-1.040-2.040.027-3.910 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.090 1.013 1.454 2.208 3.090 3.792 3.039 1.520-.065 2.090-.987 3.935-.987 1.831 0 2.350.987 3.960.948 1.637-.026 2.676-1.480 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.220-4.857-.026-3.040 2.480-4.494 2.597-4.559-1.429-2.090-3.623-2.324-4.390-2.376-2-.156-3.675 1.090-4.610 1.090zM15.530 3.830c.843-1.012 1.400-2.427 1.245-3.830-1.207.052-2.662.805-3.532 1.818-.780.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+        <span><small>Download on the</small><strong>App Store</strong></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section contact" id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">💌 Contact us</span>
+      <h2>We'd love to hear from you!</h2>
+      <p>Questions, ideas for new stories, or need a hand? Send us a note — we read every message.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-cards">
+        <a class="c-card reveal" href="mailto:mprabtani@gmail.com?subject=TapATale%20Support">
+          <span class="ic" style="background:#ffe9c7">📧</span>
+          <div><b>Email support</b><span>mprabtani@gmail.com</span></div>
+        </a>
+        <a class="c-card reveal" style="--delay:.08s" href="https://apps.apple.com/app/id6830042388" target="_blank" rel="noopener">
+          <span class="ic" style="background:#e3dcff">⭐</span>
+          <div><b>Rate us on the App Store</b><span>Reviews help other families find TapATale</span></div>
+        </a>
+        <div class="c-card reveal" style="--delay:.16s">
+          <span class="ic" style="background:#d8f6d4">⏰</span>
+          <div><b>Response time</b><span>We usually reply within 1–2 business days</span></div>
+        </div>
+        <a class="c-card reveal" style="--delay:.24s" href="#legal" data-tab="privacy">
+          <span class="ic" style="background:#ffd9ea">🛡️</span>
+          <div><b>Privacy questions</b><span>Read our Privacy Policy &amp; Terms</span></div>
+        </a>
+      </div>
+
+      <form class="form reveal" id="contactForm" style="--delay:.1s" novalidate>
+        <h3>Send a message ✏️</h3>
+        <div class="field-row">
+          <div class="field"><label for="cf-name">Your name</label><input id="cf-name" name="name" type="text" placeholder="Jane Parent" autocomplete="name" required></div>
+          <div class="field"><label for="cf-email">Your email</label><input id="cf-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required></div>
+        </div>
+        <div class="field">
+          <label for="cf-topic">Topic</label>
+          <select id="cf-topic" name="topic">
+            <option>General question</option>
+            <option>App support / bug report</option>
+            <option>Purchases &amp; restore</option>
+            <option>Story idea 💡</option>
+            <option>Privacy</option>
+            <option>Partnership / press</option>
+          </select>
+        </div>
+        <div class="field"><label for="cf-msg">Message</label><textarea id="cf-msg" name="message" placeholder="Tell us what's on your mind…" required></textarea></div>
+        <button class="btn btn-violet" type="submit">Send message 🚀</button>
+        <p class="form-note">This opens your email app with the message ready to send. For safety, we ask that messages come from a parent or guardian.</p>
+      </form>
+    </div>
+
+    <div class="faq">
+      <h3 class="reveal">Frequently asked questions</h3>
+      <div class="faq-list">
+        <details class="reveal"><summary>Which devices does TapATale work on?</summary><p>TapATale is available for iPhone and iPad on the Apple App Store.</p></details>
+        <details class="reveal"><summary>Are there ads in the app?</summary><p>No. TapATale contains no third-party advertising and no ad-tracking SDKs.</p></details>
+        <details class="reveal"><summary>Do you collect my child's data?</summary><p>No. We don't collect names, emails, location, photos or any personal information from children. Reading progress is stored on your device (or your private iCloud, if enabled).</p></details>
+        <details class="reveal"><summary>How do purchases work?</summary><p>Some extra stories may be unlocked with In-App Purchases, handled securely by Apple. Every purchase is protected by a Parental Gate. Refunds are handled by Apple Support.</p></details>
+        <details class="reveal"><summary>How do I restore my purchases?</summary><p>Use the restore option inside the app's grown-ups area (behind the Parental Gate) while signed in with the same Apple ID used for the purchase.</p></details>
+        <details class="reveal"><summary>Can I suggest a new story?</summary><p>Yes, please! Use the contact form above and choose "Story idea" — we love hearing what tales your family enjoys.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LEGAL ================= -->
+<section class="section legal" id="legal">
+  <span id="privacy" class="sr-only"></span><span id="terms" class="sr-only"></span>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">📜 Legal</span>
+      <h2>Privacy Policy &amp; Terms</h2>
+      <p>Safe, family-friendly interactive storybooks — here's exactly how we protect your family.</p>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Legal documents">
+      <button class="tab" role="tab" id="tab-privacy" aria-controls="doc-privacy" aria-selected="true" data-tab="privacy">🛡️ Privacy Policy</button>
+      <button class="tab" role="tab" id="tab-terms" aria-controls="doc-terms" aria-selected="false" data-tab="terms">📄 Terms &amp; Conditions</button>
+    </div>
+
+    <!-- PRIVACY POLICY -->
+    <article class="doc" id="doc-privacy" role="tabpanel" aria-labelledby="tab-privacy">
+      <h2>Privacy Policy</h2>
+      <span class="updated">Last Updated: November 2026</span>
+
+      <p>Welcome to <strong>TapATale</strong> ("we," "our," or "us"). We create safe, engaging, and imaginative interactive storybook experiences for children and families. Protecting the privacy of our young users and their families is our highest priority.</p>
+      <p>This Privacy Policy explains our practices regarding information collection, usage, and disclosure when you use our mobile application (the "App").</p>
+
+      <div class="note-box">
+        <strong>Kids Category &amp; Family Commitment:</strong> TapATale is built strictly for family audiences. We do not harvest personal data, do not profile children, and run zero third-party behavioral advertisements.
+      </div>
+
+      <h3>1. Compliance with Children’s Privacy Laws (COPPA &amp; GDPR-K)</h3>
+      <p>TapATale is built for early childhood audiences. We strictly comply with:</p>
+      <ul>
+        <li>The <strong>Children’s Online Privacy Protection Act (COPPA)</strong> in the United States.</li>
+        <li>The <strong>General Data Protection Regulation (GDPR / GDPR-K)</strong> in the European Union.</li>
+        <li><strong>Apple’s App Store Review Guidelines for the Kids Category</strong>.</li>
+      </ul>
+      <p>We do not knowingly collect, store, or solicit personally identifiable information (PII) from children under the age of 13 (or under 16 in certain jurisdictions).</p>
+
+      <h3>2. Information We Do NOT Collect</h3>
+      <p>To ensure complete safety and privacy for children, TapATale:</p>
+      <ul>
+        <li>Does <strong>not</strong> collect names, home addresses, emails, phone numbers, or dates of birth from children.</li>
+        <li>Does <strong>not</strong> access or track precise GPS location data.</li>
+        <li>Does <strong>not</strong> use device microphones, cameras, or photo libraries for data collection.</li>
+        <li>Does <strong>not</strong> create behavioral profiles or track children across third-party apps or websites.</li>
+        <li>Does <strong>not</strong> integrate social media networks or public chat/messaging features.</li>
+      </ul>
+
+      <h3>3. Information We May Process</h3>
+      <p>The App operates with minimal data processing, purely to support internal operations:</p>
+      <ul>
+        <li><strong>Technical Diagnostics:</strong> Aggregated, anonymous crash reports and device performance metrics (such as OS version and device model) solely to resolve bugs and optimize stability.</li>
+        <li><strong>Local Device Storage:</strong> Reading progress, unlocked stories, and sound settings are saved locally on your device or linked to your private Apple iCloud account (if enabled). This data remains under your direct control.</li>
+        <li><strong>In-App Purchase Receipts:</strong> Transactions are handled securely through Apple’s StoreKit framework. We never access, store, or process your credit card numbers or payment details.</li>
+      </ul>
+
+      <h3>4. Zero Third-Party Advertising</h3>
+      <p>TapATale contains <strong>no</strong> third-party behavioral, contextual, or targeted advertising. We do not embed ad-tracking SDKs that monitor or harvest data from children.</p>
+
+      <h3>5. Parental Gates &amp; External Links</h3>
+      <p>Any interaction outside the reading experience—such as purchasing additional stories, managing settings, contacting support, or visiting external links—is protected behind a secure <strong>Parental Gate</strong> designed to prevent accidental interactions or purchases by children.</p>
+
+      <h3>6. Data Retention and Deletion</h3>
+      <p>Because we do not store personal accounts or child information on remote servers, there is no remote personal profile data to store. You can erase all locally stored story progress and cached data at any time simply by deleting the App from your device.</p>
+
+      <h3>7. Changes to This Privacy Policy</h3>
+      <p>We may update this Privacy Policy periodically to reflect enhancements in our App or changes in legal requirements. Any modifications will be posted here with an updated "Last Updated" date.</p>
+
+      <h3>8. Contact Us</h3>
+      <p>If you have questions, feedback, or concerns regarding this Privacy Policy or your child’s privacy, please reach out to:</p>
+      <ul>
+        <li><strong>Developer:</strong> Mehul Prabtani</li>
+        <li><strong>Email:</strong> <a href="mailto:mprabtani@gmail.com">mprabtani@gmail.com</a></li>
+      </ul>
+    </article>
+
+    <!-- TERMS & CONDITIONS -->
+    <article class="doc" id="doc-terms" role="tabpanel" aria-labelledby="tab-terms" hidden>
+      <h2>Terms and Conditions</h2>
+      <span class="updated">Last Updated: November 2026</span>
+
+      <p>Please read these Terms and Conditions ("Terms") carefully before using the <strong>TapATale</strong> mobile application ("App") operated by Mehul Prabtani ("we," "our," or "us").</p>
+      <p>By downloading, accessing, or using TapATale, you agree to be bound by these Terms. If you do not agree, do not download or use the App.</p>
+
+      <h3>1. Family Use &amp; Parental Responsibility</h3>
+      <ul>
+        <li>TapATale is designed for use by children under the supervision and guidance of a parent or legal guardian.</li>
+        <li>If you are a parent or guardian allowing a minor to use the App, you agree to supervise their usage and accept full responsibility for all activities, including any transactions authorized under your Apple ID.</li>
+      </ul>
+
+      <h3>2. Intellectual Property Rights</h3>
+      <p>All content included within the App—including but not limited to illustrations, character designs, animations, stories, voiceover narrations, sound effects, music, trademarks, and code—is the exclusive property of Mehul Prabtani or its licensors.</p>
+      <p>You are granted a limited, personal, non-exclusive, non-transferable, revocable license to access and use the App solely for non-commercial, personal entertainment and educational purposes. You may not copy, reverse-engineer, modify, redistribute, or extract source assets without our prior written consent.</p>
+
+      <h3>3. In-App Purchases and Subscriptions</h3>
+      <ul>
+        <li><strong>Transactions:</strong> Certain additional stories or features may be unlocked via In-App Purchases (IAP). All transactions are processed through Apple's App Store and are governed by Apple's Media Services Terms and Conditions.</li>
+        <li><strong>Parental Gate:</strong> All purchasing options are protected by an adult verification mechanism ("Parental Gate") to prevent unintentional purchases by young users.</li>
+        <li><strong>Refunds:</strong> Pricing is clearly displayed prior to purchase confirmation. Inquiries regarding refunds or billing disputes must be submitted directly to Apple Customer Support in accordance with Apple’s refund policies.</li>
+      </ul>
+
+      <h3>4. User Conduct</h3>
+      <p>When using TapATale, you agree not to:</p>
+      <ul>
+        <li>Attempt to bypass, disable, or tamper with security features or Parental Gates.</li>
+        <li>Interfere with the proper operation of the App or exploit software bugs.</li>
+        <li>Use the App for any commercial purpose or unauthorized public exhibition.</li>
+      </ul>
+
+      <h3>5. Disclaimer of Warranties</h3>
+      <p>TapATale is provided on an <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong> basis without warranties of any kind, whether express or implied. While we strive to maintain uninterrupted and error-free operation across supported iOS devices, we do not guarantee that the App will be free from temporary interruptions or device-specific compatibility anomalies.</p>
+
+      <h3>6. Limitation of Liability</h3>
+      <p>To the maximum extent permitted under applicable law, Mehul Prabtani shall not be liable for any indirect, incidental, punitive, or consequential damages arising out of or related to your use of or inability to use the App.</p>
+
+      <h3>7. Governing Law</h3>
+      <p>These Terms shall be governed by and construed in accordance with the laws of the jurisdiction in which the developer resides, without regard to conflict of law principles.</p>
+
+      <h3>8. Contact Information</h3>
+      <p>If you have questions regarding these Terms, please contact:</p>
+      <ul>
+        <li><strong>Developer:</strong> Mehul Prabtani</li>
+        <li><strong>Email:</strong> <a href="mailto:mprabtani@gmail.com">mprabtani@gmail.com</a></li>
+      </ul>
+    </article>
+  </div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0 0 H1440 V30 C 1200 80 960 10 720 40 S 240 70 0 30Z" fill="#f6f3ff"/></svg>
+  </div>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <a href="#home" class="brand" style="margin-bottom:14px">
+          <img src="assets/img/icon.webp" alt="" width="44" height="44" loading="lazy">
+          <span><span class="tap">TapA</span><span class="tale">Tale</span></span>
+        </a>
+        <p>Magical interactive storybooks for curious little minds. Read, listen &amp; play!</p>
+        <a class="appstore sm" href="https://apps.apple.com/app/id6830042388" target="_blank" rel="noopener" aria-label="Download TapATale on the App Store">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+          <span><small>Download on the</small><strong>App Store</strong></span>
+        </a>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#stories">📚 Stories</a></li>
+          <li><a href="#play">🎮 Mini game</a></li>
+          <li><a href="#screens">📱 Screenshots</a></li>
+          <li><a href="#videos">🎬 Videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">🦊 About Us</a></li>
+          <li><a href="#contact">💌 Contact Us</a></li>
+          <li><a href="#privacy" data-tab="privacy">🛡️ Privacy Policy</a></li>
+          <li><a href="#terms" data-tab="terms">📄 Terms &amp; Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; <span id="year">2026</span> Mehul Prabtani. All rights reserved.</span>
+      <span>Made with 💛 for little dreamers</span>
+    </div>
+  </div>
+  <span class="walker" aria-hidden="true">🦊</span>
+</footer>
+
+<a class="appstore sticky-dl" id="stickyDl" href="https://apps.apple.com/app/id6830042388" target="_blank" rel="noopener" aria-label="Download TapATale on the App Store">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+  <span><small>Download on the</small><strong>App Store</strong></span>
+</a>
+
+<script src="js/main.js" defer></script>
 </body>
 </html>
-
